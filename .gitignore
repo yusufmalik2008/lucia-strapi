@@ -1,0 +1,21 @@
+# Dependencies
+backend/node_modules/
+frontend/node_modules/
+
+# Build outputs
+backend/dist/
+backend/.tmp/
+frontend/.next/
+frontend/.turbo/
+
+# Local database
+backend/database/
+
+# Environment variables
+.env
+.env.local
+*.env
+!.env.example
+
+# Docker (if applicable)
+.dockerignore
